@@ -28,10 +28,10 @@
     },
     "glob": "^14.0.7",
     "readdir-glob": {
-      "minimatch": "^11.0.3"
+      "minimatch": "^11.0.10"
     },
     "npm-run-all": {
-      "minimatch": "^11.0.3",
+      "minimatch": "^11.0.10",
       "cross-spawn": "^6.0.10"
     },
     "cross-env": {
